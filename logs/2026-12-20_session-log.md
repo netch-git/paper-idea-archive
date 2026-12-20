@@ -28,6 +28,9 @@
    * 提案シートを `ideas/003_algorithmic-management-wellbeing/proposal.md` に格納。
    * 作成リポジトリ：[`netch-git/algorithmic-management-wellbeing`](https://github.com/netch-git/algorithmic-management-wellbeing)（スモークテスト7件パス確認済み）
    * ステータス：`spun-out` に更新。
+8. **投稿済みロールモデル `000`（`ai-rhetoric-vs-substance`）のリスト登録**
+   * [`netch-git/ai-rhetoric-vs-substance`](https://github.com/netch-git/ai-rhetoric-vs-substance)（`v1.1.0`、*Scientometrics* 投稿済み）をロールモデル（`submitted`）として `000` に登録。
+   * 参照メモを `ideas/000_ai-rhetoric-vs-substance/reference.md` に作成。
 
 ## 次回検討候補
 * `netch-git/digital-government-citizen-trust` にて、オープンデータ取得・結合スクリプト（UN EGDI / World Bank WGI / OECD Trust Survey）および R（`metafor` / `clubSandwich` / `fixest`）解析パイプラインを実装する。

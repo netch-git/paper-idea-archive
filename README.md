@@ -23,11 +23,12 @@
 
 | ID | ステータス | 領域 | 仮タイトル（日本語 / 英語） | 主なデータ・手法 | ディレクトリ |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `000` | `submitted`（ロールモデル：[`ai-rhetoric-vs-substance`](https://github.com/netch-git/ai-rhetoric-vs-substance)） | 計量書誌学・生成AI | *Generative AI Writing Style and Citation Dynamics Across Computer Science and the Social Sciences* | OpenAlex API（$N=76,949$＋1-hop引用網 $N=1,000$）・Multi-Group ITS / Event Study / PPML | [`ideas/000_ai-rhetoric-vs-substance/`](ideas/000_ai-rhetoric-vs-substance/) |
 | `001` | `spun-out`（[`digital-government-citizen-trust`](https://github.com/netch-git/digital-government-citizen-trust)） | 地域DX・デジタルガバメント | デジタル行政サービスは市民の政府信頼を高めるのか？<br>*When Does Digital Government Build Citizen Trust?* | 3レベル・メタ回帰＋OECDパネル検証（UN EGDI / World Bank WGI / OECD Trust Survey） | [`ideas/001_digital-government-citizen-trust/`](ideas/001_digital-government-citizen-trust/) |
 | `002` | `spun-out`（[`ai-generated-image-aversion`](https://github.com/netch-git/ai-generated-image-aversion)） | 生成AI・人間心理・実証美学 | なぜ人はAI生成画像に失望するのか？<br>*Why Do People Dislike AI-Generated Images?* | MASEM（TSSEM）＋OSF公開IPD再解析＋RichHF-18K / ImageRewardDB | [`ideas/002_ai-generated-image-aversion/`](ideas/002_ai-generated-image-aversion/) |
 | `003` | `spun-out`（[`algorithmic-management-wellbeing`](https://github.com/netch-git/algorithmic-management-wellbeing)） | AIと組織行動・HRM | アルゴリズム管理は従業員を疲弊させるのか、自律性を高めるのか？<br>*Empowering or Exhausting?* | 3レベル・メタ回帰＋欧州職場パネル検証（Eurofound EWCS 2024 / ILOSTAT / OECD） | [`ideas/003_algorithmic-management-wellbeing/`](ideas/003_algorithmic-management-wellbeing/) |
 
-ステータス定義：`brainstorm` → `candidate` → `selected`（個別リポジトリ移行準備） → `spun-out`（個別リポジトリへ移行完了） → `parked`（保留）
+ステータス定義：`brainstorm` → `candidate` → `selected`（個別リポジトリ移行準備） → `spun-out`（個別リポジトリへ移行完了） → `submitted`（投稿済み・ロールモデル） / `parked`（保留）
 
 ---
 
@@ -41,6 +42,8 @@ paper-idea-archive/
 ├── templates/
 │   └── topic_proposal_template.md             # 新規テーマ提案用の標準テンプレート
 ├── ideas/
+│   ├── 000_ai-rhetoric-vs-substance/
+│   │   └── reference.md                       # テーマ000 ロールモデル参照（投稿済み）
 │   ├── 001_digital-government-citizen-trust/
 │   │   └── handoff.md                         # テーマ001 引継ぎ用ドキュメント
 │   ├── 002_ai-generated-image-aversion/
