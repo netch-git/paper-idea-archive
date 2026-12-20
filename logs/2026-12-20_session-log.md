@@ -31,9 +31,15 @@
 8. **投稿済みロールモデル `000`（`ai-rhetoric-vs-substance`）のリスト登録**
    * [`netch-git/ai-rhetoric-vs-substance`](https://github.com/netch-git/ai-rhetoric-vs-substance)（`v1.1.0`、*Scientometrics* 投稿済み）をロールモデル（`submitted`）として `000` に登録。
    * 参照メモを `ideas/000_ai-rhetoric-vs-substance/reference.md` に作成。
+9. **テーマ004（在宅勤務強度：ハイブリッド vs. フルリモート）の登録と個別リポジトリへのスピンアウト**
+   * テーマ：ハイブリッド勤務とフルリモート勤務は離職意図・職務満足・ワークファミリー葛藤に異なる効果をもたらすか（多層メタ分析＋欧米公開パネル統合検証）
+   * 提案シートを `ideas/004_wfh-intensity-retention-meta/proposal.md` に格納。
+   * 作成リポジトリ：[`netch-git/wfh-intensity-retention-meta`](https://github.com/netch-git/wfh-intensity-retention-meta)（スモークテスト7件パス確認済み）
+   * ステータス：`spun-out` に更新。
 
 ## 次回検討候補
 * `netch-git/digital-government-citizen-trust` にて、オープンデータ取得・結合スクリプト（UN EGDI / World Bank WGI / OECD Trust Survey）および R（`metafor` / `clubSandwich` / `fixest`）解析パイプラインを実装する。
 * `netch-git/ai-generated-image-aversion` にて、Bellaiche et al. (2023) OSF生データと RichHF-18K のパイロット解析スクリプトを実装する。
 * `netch-git/algorithmic-management-wellbeing` にて、Eurofound EWCS 2024 / ILOSTAT / OECD データの取得・結合スクリプトおよび R 解析パイプラインを実装する。
-* あるいは本アーカイブにさらに別領域のテーマ（`004_...`）を追加する。
+* `netch-git/wfh-intensity-retention-meta` にて、Eurostat `lfsa_ehomp` / WFH Research SWAA の取得テストおよび OpenAlex パイロット抽出（20本）を実施する。
+* あるいは本アーカイブにさらに別領域のテーマ（`005_...`）を追加する。
