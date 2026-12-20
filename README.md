@@ -24,7 +24,7 @@
 | ID | ステータス | 領域 | 仮タイトル（日本語 / 英語） | 主なデータ・手法 | ディレクトリ |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `001` | `spun-out`（[`digital-government-citizen-trust`](https://github.com/netch-git/digital-government-citizen-trust)） | 地域DX・デジタルガバメント | デジタル行政サービスは市民の政府信頼を高めるのか？<br>*When Does Digital Government Build Citizen Trust?* | 3レベル・メタ回帰＋OECDパネル検証（UN EGDI / World Bank WGI / OECD Trust Survey） | [`ideas/001_digital-government-citizen-trust/`](ideas/001_digital-government-citizen-trust/) |
-| `002` | `candidate`（候補） | 生成AI・人間心理・実証美学 | なぜ人はAI生成画像に失望するのか？<br>*Why Do People Dislike AI-Generated Images?* | MASEM（TSSEM）＋OSF公開IPD再解析＋RichHF-18K / ImageRewardDB | [`ideas/002_ai-generated-image-aversion/`](ideas/002_ai-generated-image-aversion/) |
+| `002` | `spun-out`（[`ai-generated-image-aversion`](https://github.com/netch-git/ai-generated-image-aversion)） | 生成AI・人間心理・実証美学 | なぜ人はAI生成画像に失望するのか？<br>*Why Do People Dislike AI-Generated Images?* | MASEM（TSSEM）＋OSF公開IPD再解析＋RichHF-18K / ImageRewardDB | [`ideas/002_ai-generated-image-aversion/`](ideas/002_ai-generated-image-aversion/) |
 
 ステータス定義：`brainstorm` → `candidate` → `selected`（個別リポジトリ移行準備） → `spun-out`（個別リポジトリへ移行完了） → `parked`（保留）
 

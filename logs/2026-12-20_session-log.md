@@ -16,11 +16,15 @@
    * [`netch-git/paper-template`](https://github.com/netch-git/paper-template) の `GEMINI.md` / `README.md` の規約を継承し、3層エコシステムを整備。
      * 基本様式・ルール：`netch-git/paper-template`
      * ネタ探し・ログ用：`netch-git/paper-idea-archive`
-     * 個別論文用：例 `netch-git/ai-rhetoric-vs-substance`、`netch-git/digital-government-citizen-trust`
+     * 個別論文用：例 `netch-git/ai-rhetoric-vs-substance`、`netch-git/digital-government-citizen-trust`、`netch-git/ai-generated-image-aversion`
 5. **テーマ001を `netch-git/paper-template` から個別リポジトリへスピンアウト**
    * 作成リポジトリ：[`netch-git/digital-government-citizen-trust`](https://github.com/netch-git/digital-government-citizen-trust)（スモークテスト7件パス確認済み）
    * ステータスを `selected` → `spun-out` に更新。
+6. **テーマ002を `netch-git/paper-template` から個別リポジトリへスピンアウト**
+   * 作成リポジトリ：[`netch-git/ai-generated-image-aversion`](https://github.com/netch-git/ai-generated-image-aversion)（スモークテスト7件パス確認済み）
+   * ステータスを `candidate` → `spun-out` に更新。
 
 ## 次回検討候補
 * `netch-git/digital-government-citizen-trust` にて、オープンデータ取得・結合スクリプト（UN EGDI / World Bank WGI / OECD Trust Survey）および R（`metafor` / `clubSandwich` / `fixest`）解析パイプラインを実装する。
+* `netch-git/ai-generated-image-aversion` にて、Bellaiche et al. (2023) OSF生データと RichHF-18K のパイロット解析スクリプトを実装する。
 * あるいは本アーカイブにさらに別領域のテーマ（`003_...`）を追加する。
