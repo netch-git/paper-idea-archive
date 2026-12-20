@@ -25,6 +25,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `001` | `spun-out`（[`digital-government-citizen-trust`](https://github.com/netch-git/digital-government-citizen-trust)） | 地域DX・デジタルガバメント | デジタル行政サービスは市民の政府信頼を高めるのか？<br>*When Does Digital Government Build Citizen Trust?* | 3レベル・メタ回帰＋OECDパネル検証（UN EGDI / World Bank WGI / OECD Trust Survey） | [`ideas/001_digital-government-citizen-trust/`](ideas/001_digital-government-citizen-trust/) |
 | `002` | `spun-out`（[`ai-generated-image-aversion`](https://github.com/netch-git/ai-generated-image-aversion)） | 生成AI・人間心理・実証美学 | なぜ人はAI生成画像に失望するのか？<br>*Why Do People Dislike AI-Generated Images?* | MASEM（TSSEM）＋OSF公開IPD再解析＋RichHF-18K / ImageRewardDB | [`ideas/002_ai-generated-image-aversion/`](ideas/002_ai-generated-image-aversion/) |
+| `003` | `spun-out`（[`algorithmic-management-wellbeing`](https://github.com/netch-git/algorithmic-management-wellbeing)） | AIと組織行動・HRM | アルゴリズム管理は従業員を疲弊させるのか、自律性を高めるのか？<br>*Empowering or Exhausting?* | 3レベル・メタ回帰＋欧州職場パネル検証（Eurofound EWCS 2024 / ILOSTAT / OECD） | [`ideas/003_algorithmic-management-wellbeing/`](ideas/003_algorithmic-management-wellbeing/) |
 
 ステータス定義：`brainstorm` → `candidate` → `selected`（個別リポジトリ移行準備） → `spun-out`（個別リポジトリへ移行完了） → `parked`（保留）
 
@@ -42,8 +43,10 @@ paper-idea-archive/
 ├── ideas/
 │   ├── 001_digital-government-citizen-trust/
 │   │   └── handoff.md                         # テーマ001 引継ぎ用ドキュメント
-│   └── 002_ai-generated-image-aversion/
-│       └── proposal.md                        # テーマ002 研究設計書
+│   ├── 002_ai-generated-image-aversion/
+│   │   └── proposal.md                        # テーマ002 研究設計書
+│   └── 003_algorithmic-management-wellbeing/
+│       └── proposal.md                        # テーマ003 研究設計書
 ├── logs/
 │   └── 2026-12-20_session-log.md              # 検討・選定セッションログ
 └── outreach/

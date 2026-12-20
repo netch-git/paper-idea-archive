@@ -16,15 +16,21 @@
    * [`netch-git/paper-template`](https://github.com/netch-git/paper-template) の `GEMINI.md` / `README.md` の規約を継承し、3層エコシステムを整備。
      * 基本様式・ルール：`netch-git/paper-template`
      * ネタ探し・ログ用：`netch-git/paper-idea-archive`
-     * 個別論文用：例 `netch-git/ai-rhetoric-vs-substance`、`netch-git/digital-government-citizen-trust`、`netch-git/ai-generated-image-aversion`
+     * 個別論文用：例 `netch-git/ai-rhetoric-vs-substance`、`netch-git/digital-government-citizen-trust`、`netch-git/ai-generated-image-aversion`、`netch-git/algorithmic-management-wellbeing`
 5. **テーマ001を `netch-git/paper-template` から個別リポジトリへスピンアウト**
    * 作成リポジトリ：[`netch-git/digital-government-citizen-trust`](https://github.com/netch-git/digital-government-citizen-trust)（スモークテスト7件パス確認済み）
    * ステータスを `selected` → `spun-out` に更新。
 6. **テーマ002を `netch-git/paper-template` から個別リポジトリへスピンアウト**
    * 作成リポジトリ：[`netch-git/ai-generated-image-aversion`](https://github.com/netch-git/ai-generated-image-aversion)（スモークテスト7件パス確認済み）
    * ステータスを `candidate` → `spun-out` に更新。
+7. **テーマ003（AIと組織行動・HRM）の立案と個別リポジトリへのスピンアウト**
+   * テーマ：アルゴリズム管理は従業員を疲弊させるのか、自律性を高めるのか？（クロスレベル・メタ回帰＋欧州職場パネル検証）
+   * 提案シートを `ideas/003_algorithmic-management-wellbeing/proposal.md` に格納。
+   * 作成リポジトリ：[`netch-git/algorithmic-management-wellbeing`](https://github.com/netch-git/algorithmic-management-wellbeing)（スモークテスト7件パス確認済み）
+   * ステータス：`spun-out` に更新。
 
 ## 次回検討候補
 * `netch-git/digital-government-citizen-trust` にて、オープンデータ取得・結合スクリプト（UN EGDI / World Bank WGI / OECD Trust Survey）および R（`metafor` / `clubSandwich` / `fixest`）解析パイプラインを実装する。
 * `netch-git/ai-generated-image-aversion` にて、Bellaiche et al. (2023) OSF生データと RichHF-18K のパイロット解析スクリプトを実装する。
-* あるいは本アーカイブにさらに別領域のテーマ（`003_...`）を追加する。
+* `netch-git/algorithmic-management-wellbeing` にて、Eurofound EWCS 2024 / ILOSTAT / OECD データの取得・結合スクリプトおよび R 解析パイプラインを実装する。
+* あるいは本アーカイブにさらに別領域のテーマ（`004_...`）を追加する。
