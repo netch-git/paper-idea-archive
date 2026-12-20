@@ -1,0 +1,63 @@
+# paper-idea-archive
+
+査読付き国際学術誌への投稿を前提とした、**論文テーマ選定・オープンデータ検証・検討ログのアーカイブ用リポジトリ**です。  
+追加アンケートや独自実験を行わず、**論文調査（PRISMA 2020準拠メタ分析）× 公的オープンデータ × 再現可能な統計解析**のみで論文化できるテーマを厳選・管理します。
+
+---
+
+## リポジトリの3層構造（エコシステム）
+
+1. **基本様式・ルール**  
+   [`netch-git/paper-template`](https://github.com/netch-git/paper-template)  
+   再現性・データ衛生・API利用・DOI実在確認・AI文体監査・ダブルブラインド対応などの研究憲法とディレクトリ雛形。
+2. **論文ネタ探しのアーカイブ・ログ（本リポジトリ）**  
+   [`netch-git/paper-idea-archive`](https://github.com/netch-git/paper-idea-archive)  
+   テーマ候補の立案、仮説モデル・データソース・先行研究の実在確認、選定ログ、発信（note等）の下書きを蓄積。
+3. **各論文ごとの個別リポジトリ（スピンアウト先）**  
+   採択・着手決定したテーマは `paper-template` をベースに個別リポジトリを作成して移行する。  
+   例：[`netch-git/ai-rhetoric-vs-substance`](https://github.com/netch-git/ai-rhetoric-vs-substance)
+
+---
+
+## テーマ一覧（Index）
+
+| ID | ステータス | 領域 | 仮タイトル（日本語 / 英語） | 主なデータ・手法 | ディレクトリ |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `001` | `selected`（引継ぎ済） | 地域DX・デジタルガバメント | デジタル行政サービスは市民の政府信頼を高めるのか？<br>*When Does Digital Government Build Citizen Trust?* | 3レベル・メタ回帰＋OECDパネル検証（UN EGDI / World Bank WGI / OECD Trust Survey） | [`ideas/001_digital-government-citizen-trust/`](ideas/001_digital-government-citizen-trust/) |
+| `002` | `candidate`（候補） | 生成AI・人間心理・実証美学 | なぜ人はAI生成画像に失望するのか？<br>*Why Do People Dislike AI-Generated Images?* | MASEM（TSSEM）＋OSF公開IPD再解析＋RichHF-18K / ImageRewardDB | [`ideas/002_ai-generated-image-aversion/`](ideas/002_ai-generated-image-aversion/) |
+
+ステータス定義：`brainstorm` → `candidate` → `selected`（個別リポジトリ移行準備） → `spun-out`（個別リポジトリへ移行完了） → `parked`（保留）
+
+---
+
+## ディレクトリ構成
+
+```text
+paper-idea-archive/
+├── README.md                                  # 本ファイル（全体設計・テーマ一覧）
+├── GEMINI.md                                  # paper-template準拠のテーマ選定・検証ルール
+├── .gitignore                                 # 大容量データ・PDF・認証情報の除外規約
+├── templates/
+│   └── topic_proposal_template.md             # 新規テーマ提案用の標準テンプレート
+├── ideas/
+│   ├── 001_digital-government-citizen-trust/
+│   │   └── handoff.md                         # テーマ001 引継ぎ用ドキュメント
+│   └── 002_ai-generated-image-aversion/
+│       └── proposal.md                        # テーマ002 研究設計書
+├── logs/
+│   └── 2026-12-20_session-log.md              # 検討・選定セッションログ
+└── outreach/
+    └── note/
+        ├── 2026-12-20_research-themes-note.md # note公開用記事（表なし・リンク/タグ整備済）
+        └── assets/
+            └── monochrome_cinema_scene.jpg    # note見出し用モノクロ映画風画像（16:9）
+```
+
+---
+
+## 新規テーマ追加から個別リポジトリ移行までの手順
+
+1. **テーマ起票**：`templates/topic_proposal_template.md` をコピーし、`ideas/NNN_<short-slug>/proposal.md` として作成する。
+2. **実在確認（必須）**：`GEMINI.md` に従い、オープンデータURL・収録期間、投稿候補誌のAPC目安、主要先行研究のDOIを一次確認する。
+3. **セッション記録**：検討経緯や却下・保留理由を `logs/YYYY-MM-DD_session-log.md` に残す。
+4. **個別リポジトリへのスピンアウト**：着手決定時は [`netch-git/paper-template`](https://github.com/netch-git/paper-template) から新規リポジトリを作成し、`proposal.md` / `handoff.md` を初期設計として移行する。本リポジトリのステータスを `spun-out` に更新し、移行先URLを追記する。

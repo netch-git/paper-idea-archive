@@ -1,0 +1,22 @@
+# セッションログ：2026-12-20
+
+## 実施内容
+1. **テーマ001（地域DX・電子政府）の立案と引継ぎドキュメント確定**
+   * テーマ：デジタル行政サービスは市民の政府信頼を高めるのか？（クロスレベル・メタ回帰＋OECDパネル検証）
+   * 引継ぎ用ドキュメントを `ideas/001_digital-government-citizen-trust/handoff.md` に格納。
+   * ステータス：`selected`（個別リポジトリ移行準備中）
+2. **テーマ002（生成AI・人間心理・実証美学）の追加立案**
+   * テーマ：なぜ人はAIが描いた画像を嫌うのか？（失望するのか）
+   * 提案シートを `ideas/002_ai-generated-image-aversion/proposal.md` に格納。
+   * ステータス：`candidate`
+3. **note用記事構成＆モノクロ映画風アイキャッチ画像の生成**
+   * 表なし・実在確認済みリンク・ハッシュタグ完備のnote用記事を作成し、`outreach/note/2026-12-20_research-themes-note.md` に保存。
+   * 16:9 モノクロ映画風の見出し画像を `outreach/note/assets/monochrome_cinema_scene.jpg` に保存。
+4. **専用アーカイブ・ログ用リポジトリ `netch-git/paper-idea-archive` の作成と移行**
+   * [`netch-git/paper-template`](https://github.com/netch-git/paper-template) の `GEMINI.md` / `README.md` の規約を継承し、3層エコシステムを整備。
+     * 基本様式・ルール：`netch-git/paper-template`
+     * ネタ探し・ログ用：`netch-git/paper-idea-archive`
+     * 個別論文用：例 `netch-git/ai-rhetoric-vs-substance`
+
+## 次回検討候補
+* テーマ001を `netch-git/paper-template` から個別リポジトリへスピンアウトするか、本アーカイブにさらに別領域のテーマ（`003_...`）を追加する。
