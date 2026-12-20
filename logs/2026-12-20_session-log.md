@@ -16,7 +16,11 @@
    * [`netch-git/paper-template`](https://github.com/netch-git/paper-template) の `GEMINI.md` / `README.md` の規約を継承し、3層エコシステムを整備。
      * 基本様式・ルール：`netch-git/paper-template`
      * ネタ探し・ログ用：`netch-git/paper-idea-archive`
-     * 個別論文用：例 `netch-git/ai-rhetoric-vs-substance`
+     * 個別論文用：例 `netch-git/ai-rhetoric-vs-substance`、`netch-git/digital-government-citizen-trust`
+5. **テーマ001を `netch-git/paper-template` から個別リポジトリへスピンアウト**
+   * 作成リポジトリ：[`netch-git/digital-government-citizen-trust`](https://github.com/netch-git/digital-government-citizen-trust)（スモークテスト7件パス確認済み）
+   * ステータスを `selected` → `spun-out` に更新。
 
 ## 次回検討候補
-* テーマ001を `netch-git/paper-template` から個別リポジトリへスピンアウトするか、本アーカイブにさらに別領域のテーマ（`003_...`）を追加する。
+* `netch-git/digital-government-citizen-trust` にて、オープンデータ取得・結合スクリプト（UN EGDI / World Bank WGI / OECD Trust Survey）および R（`metafor` / `clubSandwich` / `fixest`）解析パイプラインを実装する。
+* あるいは本アーカイブにさらに別領域のテーマ（`003_...`）を追加する。

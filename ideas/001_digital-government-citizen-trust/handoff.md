@@ -2,7 +2,8 @@
 
 * **ID**: `001`
 * **作成日**: 2026年12月20日
-* **ステータス**: `selected`（個別リポジトリ移行準備中）
+* **ステータス**: `spun-out`（個別リポジトリ移行完了）
+* **スピンアウト先リポジトリ**: [`netch-git/digital-government-citizen-trust`](https://github.com/netch-git/digital-government-citizen-trust)
 * **前提条件**: **追加アンケート・独自実験は一切不要**（既存実証研究のメタ分析＋公的オープンデータの二次解析のみで査読付き国際誌への投稿を目指す設計）
 * **基本ルール**: [`netch-git/paper-template`](https://github.com/netch-git/paper-template) 準拠
 
