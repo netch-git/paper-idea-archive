@@ -2,7 +2,8 @@
 
 * **ID**: `005`
 * **作成日**: 2026年12月22日
-* **ステータス**: `candidate`（個別リポジトリ移行前）
+* **ステータス**: `spun-out`（個別リポジトリ移行完了）
+* **スピンアウト先リポジトリ**: [`netch-git/genai-scaffolding-vs-crutch`](https://github.com/netch-git/genai-scaffolding-vs-crutch)
 * **前提条件**: **追加アンケート・独自実験・有料DBは一切不要**（0円運用可能な多層メタ分析＋国際教育統計オープンデータ検証）
 * **基本ルール**: [`netch-git/paper-template`](https://github.com/netch-git/paper-template) 準拠
 
