@@ -29,6 +29,7 @@
 | `003` | `spun-out`（[`algorithmic-management-wellbeing`](https://github.com/netch-git/algorithmic-management-wellbeing)） | AIと組織行動・HRM | アルゴリズム管理は従業員を疲弊させるのか、自律性を高めるのか？<br>*Empowering or Exhausting?* | 3レベル・メタ回帰＋欧州職場パネル検証（Eurofound EWCS 2024 / ILOSTAT / OECD） | [`ideas/003_algorithmic-management-wellbeing/`](ideas/003_algorithmic-management-wellbeing/) |
 | `004` | `spun-out`（[`wfh-intensity-retention-meta`](https://github.com/netch-git/wfh-intensity-retention-meta)） | 組織行動・柔軟な働き方（Telework） | ハイブリッド勤務とフルリモート勤務は離職意図・職務満足・WFCに異なる効果をもたらすか<br>*Does Work-From-Home Intensity Drive Divergent Effects?* | 3レベル・メタ分析＋欧米公開パネル統合（Eurostat `lfsa_ehomp` / WFH Research SWAA） | [`ideas/004_wfh-intensity-retention-meta/`](ideas/004_wfh-intensity-retention-meta/) |
 | `005` | `spun-out`（[`genai-scaffolding-vs-crutch`](https://github.com/netch-git/genai-scaffolding-vs-crutch)） | 教育工学・生成AI・認知心理 | 生成AI学習支援は「学習の足場」か「松葉杖」か<br>*Scaffolding or Crutch?* | アウトカム分離型3水準メタ分析＋国際教育統計（UNESCO UIS SDG 4 / OECD PISA 2022） | [`ideas/005_genai-scaffolding-vs-crutch/`](ideas/005_genai-scaffolding-vs-crutch/) |
+| `006` | `spun-out`（[`four-day-workweek-meta`](https://github.com/netch-git/four-day-workweek-meta)） | 労働時間制度・HRM・組織行動 | 「週4日勤務（給与維持型）」は本当に生産性と健康を両立するのか？<br>*Does Pay-Preserving Work-Time Reduction Improve Well-Being?* | アウトカム分離型3水準メタ分析＋国際労働統計パネル（OECD実労働時間 / Eurostat `lfsa_ewhun2`） | [`ideas/006_four-day-workweek-meta/`](ideas/006_four-day-workweek-meta/) |
 
 ステータス定義：`brainstorm` → `candidate` → `selected`（個別リポジトリ移行準備） → `spun-out`（個別リポジトリへ移行完了） → `submitted`（投稿済み・ロールモデル） / `parked`（保留）
 
@@ -54,11 +55,14 @@ paper-idea-archive/
 │   │   └── proposal.md                        # テーマ003 研究設計書
 │   ├── 004_wfh-intensity-retention-meta/
 │   │   └── proposal.md                        # テーマ004 研究設計書
-│   └── 005_genai-scaffolding-vs-crutch/
-│       └── proposal.md                        # テーマ005 研究設計書
+│   ├── 005_genai-scaffolding-vs-crutch/
+│   │   └── proposal.md                        # テーマ005 研究設計書
+│   └── 006_four-day-workweek-meta/
+│       └── proposal.md                        # テーマ006 研究設計書
 ├── logs/
 │   ├── 2026-12-20_session-log.md              # 検討・選定セッションログ
-│   └── 2026-12-22_session-log.md              # テーマ005追加ログ
+│   ├── 2026-12-22_session-log.md              # テーマ005追加・スピンアウトログ
+│   └── 2026-12-23_session-log.md              # テーマ006追加・スピンアウトログ
 └── outreach/
     └── note/
         ├── 2026-12-20_research-themes-note.md # note公開用記事（表なし・リンク/タグ整備済）
