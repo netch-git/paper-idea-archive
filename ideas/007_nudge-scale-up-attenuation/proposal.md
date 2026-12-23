@@ -2,8 +2,8 @@
 
 * **ID**: `007`
 * **作成日**: 2026年12月23日
-* **ステータス**: `candidate`
-* **スピンアウト先リポジトリ**: （着手決定後に作成）
+* **ステータス**: `spun-out`（個別リポジトリ移行完了）
+* **スピンアウト先リポジトリ**: [`netch-git/nudge-scale-up-attenuation`](https://github.com/netch-git/nudge-scale-up-attenuation)
 * **前提条件**: **追加アンケート・独自実験・有料DBは一切不要**（0円運用可能な出版バイアス補正付き多層メタ分析＋家庭エネルギー消費パネル統合検証）
 * **基本ルール**: [`netch-git/paper-template`](https://github.com/netch-git/paper-template) 準拠
 
