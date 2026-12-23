@@ -13,8 +13,13 @@
    * ステータス：`candidate`
    * オープンデータ：Eurostat `nrg_d_hhq`（DOI: `10.2908/nrg_d_hhq`）、World Bank WDI API v2、OSF（`osf.io/svz6e/`, `osf.io/ubt9a/`）。
    * Crossref API にて主要先行研究のDOI（`10.3982/ECTA18709`, `10.1073/pnas.2200300119`, `10.1073/pnas.2107346118`, Correction `10.1073/pnas.2204059119`）および各オープンデータURLの実在・疎通を確認済み（`data.worldbank.org` は HEAD リクエストで HTTP 403 が返ったが API ドキュメント URL は HTTP 200 確認済み）。
+3. **テーマ002（AI生成画像への失望メカニズム）のステータスを `submitted` に更新**
+   * 投稿先：*Computers in Human Behavior*（Elsevier）
+   * 受付番号：`CHB-D-26-11258`（2026年12月23日受付確認）
+   * 投稿タイトル：*Perceptual Artifacts and Attribution Disappointment in Human Evaluations of AI-Generated Images*
+   * `README.md` および `ideas/002_ai-generated-image-aversion/proposal.md` を更新。
 
 ## 次回検討候補
 * テーマ007の個別リポジトリ移行（`paper-template` ベース）または事前検証（`osf.io/svz6e/` / Eurostat `nrg_d_hhq` / World Bank API v2 の疎通確認、OpenAlex での2022–2026年環境・省エネRCT試験抽出15–20本）。
 * `netch-git/four-day-workweek-meta` にて、OECD 実労働時間パネル / Eurostat `lfsa_ewhun2` の取得スクリプト作成、および Campbell (2024) を起点とした照合シート・OpenAlex パイロット抽出（15–20本）を実施する。
-* あるいは各スピンアウト済みリポジトリ（`001`–`005`）のデータ取得・パイロット解析を進める。
+* あるいは各スピンアウト済みリポジトリ（`001`, `003`–`005`）のデータ取得・パイロット解析を進める。

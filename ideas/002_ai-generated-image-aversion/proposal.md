@@ -2,7 +2,7 @@
 
 * **ID**: `002`
 * **作成日**: 2026年12月20日
-* **ステータス**: `spun-out`（個別リポジトリ移行完了）
+* **ステータス**: `submitted`（2026年12月23日投稿済み：*Computers in Human Behavior*, Manuscript No. `CHB-D-26-11258`, Title: *Perceptual Artifacts and Attribution Disappointment in Human Evaluations of AI-Generated Images*）
 * **スピンアウト先リポジトリ**: [`netch-git/ai-generated-image-aversion`](https://github.com/netch-git/ai-generated-image-aversion)
 * **前提条件**: **追加アンケート・独自実験は不要**（メタ分析構造方程式モデリング＋公開実験生データ再解析＋大規模AI画像評価オープンデータ解析）
 * **基本ルール**: [`netch-git/paper-template`](https://github.com/netch-git/paper-template) 準拠
