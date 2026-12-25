@@ -31,6 +31,7 @@
 | `005` | `spun-out`（[`genai-scaffolding-vs-crutch`](https://github.com/netch-git/genai-scaffolding-vs-crutch)） | 教育工学・生成AI・認知心理 | 生成AI学習支援は「学習の足場」か「松葉杖」か<br>*Scaffolding or Crutch?* | アウトカム分離型3水準メタ分析＋国際教育統計（UNESCO UIS SDG 4 / OECD PISA 2022） | [`ideas/005_genai-scaffolding-vs-crutch/`](ideas/005_genai-scaffolding-vs-crutch/) |
 | `006` | `spun-out`（[`four-day-workweek-meta`](https://github.com/netch-git/four-day-workweek-meta)） | 労働時間制度・HRM・組織行動 | 「週4日勤務（給与維持型）」は本当に生産性と健康を両立するのか？<br>*Does Pay-Preserving Work-Time Reduction Improve Well-Being?* | アウトカム分離型3水準メタ分析＋国際労働統計パネル（OECD実労働時間 / Eurostat `lfsa_ewhun2`） | [`ideas/006_four-day-workweek-meta/`](ideas/006_four-day-workweek-meta/) |
 | `007` | `spun-out`（[`nudge-scale-up-attenuation`](https://github.com/netch-git/nudge-scale-up-attenuation)） | 行動公共政策・環境心理・行動経済学 | 選択アーキテクチャ（ナッジ）の実効性と「スケールアップ時の効果減衰」<br>*Choice Architecture Effectiveness and Scale-Up Attenuation* | 出版バイアス補正付き多層メタ分析（RoBMA / CR2）＋家庭エネルギー消費パネル（Eurostat `nrg_d_hhq` / World Bank WDI / OSF） | [`ideas/007_nudge-scale-up-attenuation/`](ideas/007_nudge-scale-up-attenuation/) |
+| `008` | `spun-out`（[`human-ai-synergy-meta`](https://github.com/netch-git/human-ai-synergy-meta)） | 意思決定・HCI・経営情報システム | 人間とAIの協働はいつ「シナジー」から「過信・嫌悪の損失」へ転じるのか？<br>*When Does Human–AI Collaboration Yield Synergy Versus Loss?* | 二重ベースライン3水準メタ分析＋欧州企業AI導入パネル（Eurostat `isoc_eb_ain2` / OECD.AI）＋実行コード＆Colab | [`ideas/008_human-ai-synergy-meta/`](ideas/008_human-ai-synergy-meta/) |
 
 ステータス定義：`brainstorm` → `candidate` → `selected`（個別リポジトリ移行準備） → `spun-out`（個別リポジトリへ移行完了） → `submitted`（投稿済み・ロールモデル） / `parked`（保留）
 
@@ -60,12 +61,15 @@ paper-idea-archive/
 │   │   └── proposal.md                        # テーマ005 研究設計書
 │   ├── 006_four-day-workweek-meta/
 │   │   └── proposal.md                        # テーマ006 研究設計書
-│   └── 007_nudge-scale-up-attenuation/
-│       └── proposal.md                        # テーマ007 研究設計書
+│   ├── 007_nudge-scale-up-attenuation/
+│   │   └── proposal.md                        # テーマ007 研究設計書
+│   └── 008_human-ai-synergy-meta/
+│       └── proposal.md                        # テーマ008 研究設計書
 ├── logs/
 │   ├── 2026-12-20_session-log.md              # 検討・選定セッションログ
 │   ├── 2026-12-22_session-log.md              # テーマ005追加・スピンアウトログ
-│   └── 2026-12-23_session-log.md              # テーマ006スピンアウト・テーマ007追加ログ
+│   ├── 2026-12-23_session-log.md              # テーマ006スピンアウト・テーマ007追加ログ
+│   └── 2026-12-25_session-log.md              # テーマ008追加・スピンアウトログ
 └── outreach/
     └── note/
         ├── 2026-12-20_research-themes-note.md # note公開用記事（表なし・リンク/タグ整備済）
